@@ -1,0 +1,21 @@
+id: H000110
+slug: goal-commitment-fishing-net-task
+title: Goal Commitment / Fishing-Net Task
+short_description: Browser-native Fishing-Net task preserving dynamic offers, commitment, abandonment, and goal completion.
+acquisition: behavior
+variant: html
+license: MIT
+language: Chinese
+canonical: false
+cognitive_domain: [goal-commitment, decision-making, cognitive-flexibility]
+maturity: smoke_tested
+version:
+  release_tag: v0.1.0
+contracts:
+  taps: v0.2.0
+runtime:
+  profile: web
+  entrypoint: main.ts
+canonical_task: T000110-goal-commitment-fishing-net-task
+maintainer: [TaskBeacon]
+
